@@ -1,6 +1,9 @@
 
 # PROBLEMA 3: CONTROL DE INVENTARIO
 # Fase 5 - Fundamentos de Programacion
+# Mailen Ahide Leon Cifuentes 
+# Grupo:213022B_2204
+# Fecha: 28/11/2026
 
 # 1. Funcion para calcular la cantidad que se debe solicitar
 def calcular_reabastecimiento(stock_actual, stock_minimo):
